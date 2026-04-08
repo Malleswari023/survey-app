@@ -37,7 +37,7 @@ SurveyApp/
 
 ▶️ How to Run
 Clone the repository:
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Malleswari023/survey-app.git
 Open in Android Studio
 Run on emulator or device
 
